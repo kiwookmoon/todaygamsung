@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">오늘의 감성</string>
+    <string name="milestone_note">잠금화면 교체 테스트 (마일스톤 3 미리 확인)</string>
+    <string name="apply_lock_only">잠금화면에만 적용</string>
+    <string name="apply_home_and_lock">홈·잠금화면 모두 적용</string>
+    <string name="status_applying">적용 중…</string>
+    <string name="status_done">%1$s: 적용 완료 (id %2$d)</string>
+    <string name="status_refused">%1$s: 시스템이 거부함</string>
+    <string name="status_error">%1$s: 오류 %2$s</string>
+</resources>
